@@ -1,0 +1,12 @@
+# Modularer Medienserver um den laufenden Jellyfin-Stack.
+# Diese Datei startet nichts von selbst: zuerst inspect, dann generate.
+# Andere Container (Home Assistant, Gitea, Portainer, …) gehören nicht hierher.
+
+name: mediaserver
+
+include:
+  - generated/jellyfin.yml
+  - generated/tinymediamanager.yml
+  - generated/qbittorrent.yml
+  - generated/piwigo.yml
+  - compose/extra-libraries.yml

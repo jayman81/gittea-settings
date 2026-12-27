@@ -1,0 +1,11 @@
+# Kopiervorlage. Die aktive Datei ist compose/extra-libraries.yml
+services:
+  jellyfin:
+    volumes:
+      - /media/4TB/Filme_neu:/media/filme-neu
+  tinymediamanager:
+    volumes:
+      - /media/4TB/Filme_neu:/media/filme-neu
+  piwigo:
+    volumes:
+      - /media/4TB/Fotos_neu:/gallery/fotos-neu

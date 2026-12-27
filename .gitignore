@@ -1,0 +1,8 @@
+.env
+generated/*
+!generated/.gitkeep
+!generated/README.md
+inspect-output/
+__pycache__/
+*.pyc
+*.log

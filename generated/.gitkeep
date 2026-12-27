@@ -1,0 +1,2 @@
+# Auf dem Server mit ./scripts/generate-from-inspect.py erzeugen.
+# Die erzeugten YAML-Dateien enthalten bestehende Mounts und gehören nicht ins Git.

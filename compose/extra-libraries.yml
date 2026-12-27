@@ -1,0 +1,20 @@
+# Zusätzliche Film- und Foto-Ordner.
+# Bestehende Mounts stehen in generated/*.yml und bleiben unverändert.
+# Neue Host-Ordner hier eintragen, danach nur den betroffenen Dienst neu erzeugen.
+#
+# Beispiel Filme (Jellyfin + tinyMediaManager denselben Host-Pfad sehen lassen):
+# services:
+#   jellyfin:
+#     volumes:
+#       - /media/4TB/Filme_neu:/media/filme-neu
+#   tinymediamanager:
+#     volumes:
+#       - /media/4TB/Filme_neu:/media/filme-neu
+#
+# Beispiel Fotos (Piwigo, Unterordner der Galerie):
+# services:
+#   piwigo:
+#     volumes:
+#       - /media/4TB/Fotos_neu:/gallery/fotos-neu
+
+services: {}
